@@ -3,8 +3,6 @@ Rapporten för det här arbetet ska vara i en post-mortem form. Fokus ligger på
 
 ##Post Mortem
 
-
-
 ##Inledning
 Här beskriver du kortfattat arbetets syfte/mål, arbetssätt, genomförande.
 Vad är det för något du ska utveckla, berätta om din inspiration och ideer.
